@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+type: software
+message: "If you use this code, please cite the archived release."
+title: "Coverage-dependent ascertainment of transcriptome-inferred mitochondrial DNA deletions in Parkinson's disease substantia nigra: analysis code"
+authors:
+  - family-names: "Demir Ünal"
+    given-names: "Esra"
+    affiliation: "Department of Neurology, Ankara Yildirim Beyazit University Faculty of Medicine, Ankara, Turkiye"
+    orcid: "https://orcid.org/0000-0002-1752-9619"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/esra426/mtdna-coverage-ascertainment"
+keywords:
+  - mitochondrial DNA deletion
+  - single-nucleus RNA sequencing
+  - Parkinson's disease
+  - sequencing coverage
+  - ascertainment bias
