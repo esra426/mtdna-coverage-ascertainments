@@ -10,7 +10,7 @@ authors:
 version: "1.0.0"
 date-released: "2026-12-14"
 license: MIT
-repository-code: "https://github.com/esra426/mtdna-coverage-ascertainment"
+repository-code: "https://github.com/esra426/mtdna-coverage-ascertainments"
 keywords:
   - mitochondrial DNA deletion
   - single-nucleus RNA sequencing
